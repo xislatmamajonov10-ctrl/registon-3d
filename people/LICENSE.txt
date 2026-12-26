@@ -19,3 +19,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Sounds (sfx.js): people talking - "Restaurant Ambiance" by stephan, public domain (soundbible.com);
+birds - kvgarlic, CC0 (freesound.org 156826); steps and doors - Kenney (kenney.nl), CC0;
+page turns - Ben Burnes, CC0; keyboard - SFX Kit by Wyzowl, CC0.
