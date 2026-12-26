@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@500;600;700&display=swap">
 <style>
-:root{color-scheme:light;--ink:#25262b;--or:#c8641f;--line:#d9d9de}
+:root{color-scheme:light;--ink:#25262b;--or:#e84e10;--line:#d9d9de}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0;overflow:hidden;background:#fff;color:var(--ink);font:500 15px/1.4 Montserrat,Arial,sans-serif}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -69,15 +69,19 @@ body:not(.edit) #evac,body:not(.edit) #room{display:none!important}
 #pl{display:none;position:absolute;left:16px;bottom:294px;z-index:3;width:250px;background:#fff;border-radius:14px;padding:6px;box-shadow:0 6px 26px #0004;max-height:60vh;overflow:auto}#pl.on{display:block}#pl button{display:flex;justify-content:space-between;gap:12px;width:100%;min-height:44px;border:0;background:none;border-radius:9px;padding:0 12px;align-items:center;text-align:left;font-size:15px;font-weight:600}#pl button:hover,#pl button:focus-visible{background:#f3f3f5}#pl span{color:#5b5d66;font-weight:500;font-size:13px;white-space:nowrap}
 #cap{display:none;--p:0;position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:4;width:min(440px,calc(100% - 28px));background:#1d1f25e6;color:#fff;border-radius:16px;padding:14px 16px 12px;text-align:center;overflow:hidden}#cap:before{content:'';position:absolute;left:0;top:0;height:3px;width:100%;background:var(--or);transform-origin:0 0;transform:scaleX(var(--p))}#cap p{margin:0;font-size:19px;line-height:1.25;font-weight:700}#cap small{display:block;font-size:15px;color:#d9dadf;margin-top:2px}#cap div{display:flex;gap:8px;justify-content:center;margin-top:11px}#cap button{box-shadow:none;color:#1d1f25;padding:0 13px}.fend #tsnd{display:none}#cap button{white-space:nowrap}#cap i{font-style:normal}#cap i+i{display:none}.fend #cap i{display:none}.fend #cap i+i{display:inline}#cap #tsnd{background:#ffffff24;color:#fff}
 .tour #cap{display:block}.tour #ex,.tour #stick,.tour #acts,.tour #bar,.tour #lift,.tour #pl,.tour #map,.tour #zone,.tour header{display:none!important}
-#film{display:none;position:absolute;inset:0;pointer-events:none;z-index:2;overflow:hidden}.tour #film{display:block}#film svg{position:absolute;inset:0;width:100%;height:100%}#film line{stroke:#fff;stroke-width:2;opacity:0;transition:opacity .2s}#film circle{fill:var(--or);stroke:#fff;stroke-width:2.5;opacity:0;transition:opacity .2s}
-.pin{position:absolute;left:0;top:0;max-width:min(230px,58vw);opacity:0;transition:opacity .22s}.pin.on{opacity:1}.pin b,.pin span{display:block}.pin b{background:var(--or);color:#fff;font-size:16px;line-height:1.2;padding:7px 12px 6px;border-radius:11px 11px 0 0}.pin span{background:#fff;color:#25262b;font-size:13.5px;line-height:1.3;font-weight:500;padding:6px 12px 8px;border-radius:0 0 11px 11px}
+#film{display:none;position:absolute;inset:0;pointer-events:none;z-index:2;overflow:hidden}.tour #film{display:block}#film svg{position:absolute;inset:0;width:100%;height:100%}#film line{stroke:#fff;stroke-width:2;opacity:0;transition:opacity .45s}#film circle{fill:var(--or);stroke:#fff;stroke-width:2.5;opacity:0;transition:opacity .2s}
+.pin{position:absolute;left:0;top:0;max-width:min(230px,58vw);opacity:0;transition:opacity .45s}.pin.on{opacity:1}.pin b,.pin span{display:block}.pin b{background:var(--or);color:#fff;font-size:16px;line-height:1.2;padding:7px 12px 6px;border-radius:11px 11px 0 0}.pin span{background:#fff;color:#25262b;font-size:13.5px;line-height:1.3;font-weight:500;padding:6px 12px 8px;border-radius:0 0 11px 11px}
 #fade{position:absolute;inset:0;background:#101114;opacity:0;pointer-events:none;transition:opacity .28s;z-index:1}#fade.on{opacity:1}
 #hi #auto{margin-top:10px;background:#f1f1f4;color:#25262b}#hi #auto:disabled{color:#9a9ba3}
 @media(max-width:640px){.walk #ex{left:128px;right:72px;top:52px;bottom:auto;gap:6px;flex-wrap:wrap}#ex button{height:38px;padding:0 10px;font-size:13px}#pl{left:14px;top:142px;bottom:auto;width:230px}#cap{bottom:14px}#cap p{font-size:17px}#cap small{font-size:14px}}
+body,button,input,select,textarea{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","SF Pro",system-ui,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.01em}
+#hi .lg{display:block;height:44px;width:auto;margin:0 0 20px}#hi h2{margin-bottom:2px}#hi .fil{margin:0 0 12px;font-size:17px;font-weight:600;color:var(--or)}
+header img{display:block;height:30px;width:auto;margin:0 0 7px}header .fil{margin:1px 0 0;font-weight:600}.walk header img{filter:drop-shadow(0 1px 3px #0007)}
+@media(max-width:640px){#hi .lg{height:38px;margin-bottom:16px}header img{height:24px;margin-bottom:4px}.walk header #sub{display:none}.walk #map{top:100px!important}.walk #ex{top:100px!important}#pl{top:190px!important}}
 </style></head><body>
-<header><h1>Registon o‘quv markazi</h1><p id="sub">Aylantiring, yaqinlashtiring, qavatni bosing</p></header>
+<header><img src="tex/registon-belgi.svg" alt=""><h1>Registon o‘quv markazi</h1><p class="fil">Farg‘ona filiali</p><p id="sub">Aylantiring, yaqinlashtiring, qavatni bosing</p></header>
 <div id="lab"></div>
-<div id="hi" role="dialog" aria-labelledby="hit"><div><img src="tex/logo2.png" alt="" width="64" height="67"><h2 id="hit">Registon o‘quv markazi</h2><p>Farzandingiz o‘qiydigan joyni ichkaridan ko‘ring. Qavatlar bo‘ylab yuring, zallar va qabul bo‘limini tomosha qiling.</p><ul id="how"></ul><button id="start" disabled>Yuklanmoqda…</button><button id="auto" disabled>Avtomatik sayohat (1 daqiqa)</button></div></div>
+<div id="hi" role="dialog" aria-labelledby="hit"><div><img class="lg" src="tex/registon.svg" alt="Registon"><h2 id="hit">Registon o‘quv markazi</h2><p class="fil">Farg‘ona filiali</p><p>Farzandingiz o‘qiydigan joyni ichkaridan ko‘ring. Qavatlar bo‘ylab yuring, zallar va qabul bo‘limini tomosha qiling.</p><ul id="how"></ul><button id="start" disabled>Yuklanmoqda…</button><button id="auto" disabled>Avtomatik sayohat (3 daqiqa)</button></div></div>
 <nav id="lift" aria-label="Qavatlar"></nav>
 <section id="room" hidden><label for="rname" id="rl">Xona nomi</label><input id="rname" maxlength="40" placeholder="Masalan: IELTS xonasi"><div><button id="rcopy">Nomlarni nusxalash</button><button id="rclose">Yopish</button></div></section>
 <canvas id="map" width="420" height="300" aria-label="Xarita"></canvas><div id="zone" aria-live="polite"></div><div id="fade"></div><div id="ex"><button id="tour">Sayohat</button><button id="where" aria-expanded="false" aria-controls="pl">Joylar</button><button id="snd" aria-pressed="true">Ovoz</button></div><div id="pl" role="group" aria-label="Joylar"></div><div id="film"><svg aria-hidden="true"></svg></div><div id="cap"><p aria-live="polite"></p><small></small><div><button id="tnext"><i>Keyingi joy</i><i>Qayta ko‘rish</i></button><button id="tstop"><i>To‘xtatish</i><i>O‘zim yuraman</i></button><button id="tsnd" aria-pressed="true">Ovoz</button></div></div><div id="stick" aria-label="Yurish"><i></i></div><div id="acts"><button id="eye" aria-pressed="false">Ko‘z bilan</button><button id="jump">Sakrash</button><button id="run" aria-pressed="false">Yugurish</button></div>
@@ -1021,18 +1025,73 @@ let sdst=0,slast=0,sidle=3;function sounds(dt){const c=SND.c;if(!c||c.state!=='r
 const PLC=[['Kirish','ko‘cha',938,-215,-1.5,0],['Markaziy zal','1-qavat',935,195,0,.35],['Support zona','-1 qavat',1000,330,-H,-.35],['Coworking zali','-1 qavat',1250,430,-H,2.6],['Qabul bo‘limi','2-qavat',985,345,H,3.35],['National yo‘lagi','2-qavat',860,373,H,-1.57],['3-qavat zali','3-qavat',1040,400,2*H,-1.35],['IELTS zonasi','3-qavat',735,380,2*H,-1.57],['Rangli yo‘lak','3-qavat',1185,380,2*H,1.57],['Silicon Valley','3-qavat',1374,476,2*H,.3],['Media room','3-qavat',1374,604,2*H,-1.4]];
 const put3=(x,y,h,yaw)=>{W.x=X(x);W.z=Z(y);W.y=W.vis=h;W.vy=0;W.yaw=W.face=yaw;W.pit=.13;W.dist=2;W.gr=undefined;W.dm=undefined;W.pc=W.po=0;lx=ly=0;me.f=null;me.gy=undefined};
 let fd=0;const cutTo=f=>{clearTimeout(fd);$('fade').classList.add('on');fd=setTimeout(()=>{f();fd=setTimeout(()=>$('fade').classList.remove('on'),90)},290)};
-/* ---- the film: a flying camera, no walker; h is metres above the first floor; a key with a look point turns there, one without looks along the flight */
-const B0=-H,B2=H,B3=2*H,SEC=[[0,'Registon o‘quv markazi','Farg‘ona filiali',0],[8,'1-qavat','Markaziy zal',1],[18.4,'-1 qavat','Support zona',2],[26,'-1 qavat','Coworking zali',3],[34,'2-qavatga chiqamiz','',1],[38.6,'2-qavat','Qabul bo‘limi',4],[50,'3-qavat','Zal',6],[54.6,'3-qavat','Dars xonalari',8],[60,'Registon o‘quv markazi','Sizni kutamiz',0]];
-const KEY=[[0,690,-560,2.2,950,60,6.5],[3.4,800,-440,4.6,950,60,6.2],[5.8,925,-330,2.2,940,60,2.6],[7.2,938,-120,1.6],[8.2,938,60,1.75,1000,330,1.5],[9.4,935,170,1.8,1130,190,1.9],[11.6,925,235,1.8,1136,290,1.7],[13.4,960,300,1.75,1120,330,1.55],[14.4,1070,322,1.7],[15.1,1101,270,1.6],[16.1,1101,110,.05],[16.7,1080,79,-.25],[17.1,1045,78,-.3],[17.6,1029,112,-.6],[18.6,1026,262,-2.0,960,600,-2.6],[20,1012,330,-2.0,930,640,-2.7],[22.2,985,372,-1.95,800,540,-2.6],[23.8,955,392,-1.95,770,300,-2.1],[24.8,1000,384,-1.95],[26.2,1180,380,-1.95,1330,230,-2.6],[28.4,1215,385,-1.8,1330,170,-2.7],[30.6,1235,400,-1.8,1370,560,-2.7],[33.9,1262,408,-1.75,1390,640,-2.8],
- [34.02,935,395,1.7],[34.9,830,418,1.65],[35.3,808,470,1.75],[36.4,808,632,3.6],[36.9,832,672,3.85],[37.4,1055,673,3.9],[37.8,1091,640,4.05],[38.7,1093,520,5.5],[39.2,1099,440,5.55],[40,1085,392,5.6,960,200,5.2],[42,1010,378,5.6,935,200,5.3],[43.7,985,376,5.6,770,350,6.2],[45.5,975,376,5.6,1140,379,6.6],[46.4,1070,392,5.55],[47,1097,440,5.5],[47.4,1060,478,5.5],[47.9,840,479,5.5],[48.2,808,512,5.75],[49,808,635,7.4],[49.3,832,672,7.6],[49.7,1055,673,7.65],[50,1091,640,7.8],[50.6,1093,515,9.2],[51.2,1075,430,9.35,900,316,9],[52.4,1040,404,9.4,840,440,8.7],[53.5,1010,396,9.4,600,360,9.2],[54.9,1030,386,9.35,1200,380,9.3],[56,1190,380,9.3,1420,350,9.4],[58,1330,380,9.3,1600,378,9.5],[59.9,1500,380,9.3,1800,379,9.2],
- [60.02,1240,-430,3.2,950,40,5.5],[64,1100,-640,8,950,40,5.6],[68,945,-800,6.4,950,40,6],[400,945,-800,6.4,950,40,6]];
-const CUTS=[34,60],PINS=[[1.2,5.6,950,40,11.4,'Registan LC','4 qavat: -1, 1, 2 va 3'],[4.2,6.8,938,30,1.9,'Kirish','Shu yerdan kiramiz'],[8.9,11.6,1134,150,2.3,'Sertifikatlar','O‘quvchilar natijalari'],[10.6,14,1134,332,1.9,'E’lonlar doskasi','Ustozlar, tadbirlar va yangiliklar'],[18.8,22,960,622,-2.6,'Administratorlar','Savollaringizga javob beradi'],[20.6,23.8,806,540,-2.5,'Yakka ish joylari','Tinch o‘tirib shug‘ullanish uchun'],[21.6,24.2,822,470,-1.1,'Moliya bo‘limi','To‘lov masalalari bo‘yicha'],[26.4,30,1330,190,-2.9,'Umumiy stollar','Birga dars tayyorlash joyi'],[30,33.8,1380,620,-2.7,'Yog‘och amfiteatr','Uchrashuv va suhbatlar uchun'],[39.8,43.2,980,243,4.8,'Qabul bo‘limi','Kurslar haqida ma’lumot beradi'],[42.9,45,766,379,6.9,'National','Chap yo‘lakdagi xonalar'],[45,46.8,1133,379,6.9,'International','O‘ng yo‘lakdagi xonalar'],[51,53.2,1036,318,9.4,'SEOUL xonasi','Oyna devorli dars xonasi'],[52,54.4,850,450,8.6,'Administrator','3-qavat bo‘yicha yordam beradi'],[53,54.9,560,330,9.4,'IELTS zonasi','Chap yo‘lak'],[55.8,58.4,1451,323,9.1,'Raqamli xonalar','Har birining o‘z rangi bor'],[57.2,59.8,1514,379,10.2,'CDI ROOM','Kompyuterda IELTS uchun']];
-const FX=[5.9,13.6,24,33.5,46.1,54.3,59.5];
-/* smooth curve through the keys that never swings past them, so it stays clear of the walls */
-const curve=(K,c)=>{const n=K.length,d=[],m=[];for(let i=0;i<n-1;i++)d.push((K[i+1][c]-K[i][c])/(K[i+1][0]-K[i][0]));for(let i=0;i<n;i++)m.push(i&&i<n-1&&d[i-1]*d[i]>0?2*d[i-1]*d[i]/(d[i-1]+d[i]):i===0||i===n-1?0:0);return t=>{let i=0;while(i<n-2&&t>=K[i+1][0])i++;const h=K[i+1][0]-K[i][0],u=Math.max(0,Math.min(1,(t-K[i][0])/h)),a=u*u,b=a*u;return(2*b-3*a+1)*K[i][c]+(b-2*a+u)*h*m[i]+(3*a-2*b)*K[i+1][c]+(b-a)*h*m[i+1]}};
-const PART=[[0,34],[34,60],[60,999]].map(([a,b])=>{const K=KEY.filter(k=>k[0]>=a&&k[0]<b),p=[1,2,3].map(c=>curve(K,c));let last=null;
- const Q=K.map(k=>{let dx,dy,dz;if(k.length>4){dx=X(k[4])-X(k[1]);dy=k[6]-k[3];dz=Z(k[5])-Z(k[2])}else{const e=Math.min(b-.05,k[0]+.42),f=Math.max(a,k[0]-.12);dx=X(p[0](e))-X(p[0](f));dy=(p[2](e)-p[2](f))*.55;dz=Z(p[1](e))-Z(p[1](f))}let y=Math.atan2(dx,dz);if(last!==null)y=last+Math.atan2(Math.sin(y-last),Math.cos(y-last));last=y;return[k[0],y,Math.atan2(dy,Math.hypot(dx,dz))]});return{a,b,p,y:curve(Q,1),v:curve(Q,2)}});
-const fcam=(t,o)=>{const P=PART.find(q=>t<q.b)||PART[2];for(let i=0;i<3;i++)o.p[i]=P.p[i](t);const y=P.y(t),v=P.v(t);o.d[0]=Math.sin(y)*Math.cos(v);o.d[1]=Math.sin(v);o.d[2]=Math.cos(y)*Math.cos(v);return o};
+/* ---- the film: the camera walks up to a floor, stops, shows one place after another with its name, turning slowly in between.
+   go = walk along points [plan x, plan y, metres above the 1st floor]; see = turn to a point and name it; everything is laid out once and smoothed */
+const B0=-H,B2=H,B3=2*H,FILM=[
+ {sec:['Registon o‘quv markazi','Farg‘ona filiali',0]},{at:[735,-520,2.6],look:[950,40,6.6]},
+ {go:[[820,-430,3.4],[905,-330,2.7]],v:1.5,to:[950,40,6.4],pin:[950,40,8.6,'Registan LC','4 qavat: -1, 1, 2 va 3'],early:2.4},
+ {see:[938,30,1.8],pin:[938,30,1.9,'Kirish','Shu yerdan kiramiz']},
+ {sec:['1-qavat','Markaziy zal',1]},{go:[[938,-215,1.7],[938,-60,1.6],[936,90,1.72],[915,205,1.75]],v:2.1,to:[1134,150,2.0]},
+ {see:[1134,150,2.0],pin:[1134,150,2.3,'Sertifikatlar','O‘quvchilar natijalari']},
+ {see:[800,560,1.7],pin:[806,520,1.2,'Zina','2-qavatga olib chiqadi']},
+ {go:[[965,272,1.75],[1034,309,1.75]],v:1.3,to:[1134,322,1.75]},
+ {see:[1134,322,1.75],pin:[1134,332,1.95,'E’lonlar doskasi','Ustozlar, tadbirlar va yangiliklar']},
+ {sec:['-1 qavat','Support zona',2]},{go:[[1078,300,1.68],[1101,270,1.55],[1101,110,.05],[1080,79,-.25],[1045,78,-.3],[1029,112,-.6],[1026,262,-2.0],[1008,352,-2.0]],v:2.0,to:[960,622,-2.5]},
+ {see:[960,622,-2.4],pin:[960,622,-2.6,'Administratorlar','Savollaringizga javob beradi']},
+ {see:[806,545,-2.4],pin:[806,540,-2.5,'Yakka ish joylari','Tinch o‘tirib shug‘ullanish uchun']},
+ {see:[822,452,-1.6],pin:[822,470,-1.1,'Moliya bo‘limi','To‘lov masalalari bo‘yicha']},
+ {see:[600,381,-2.1],pin:[600,381,-1.9,'Dars xonalari','Liverpool, Manchester va boshqalar']},
+ {sec:['-1 qavat','Coworking zali',3]},{go:[[1062,381,-1.95],[1160,381,-1.92],[1222,398,-1.88]],v:1.7,to:[1330,190,-2.6]},
+ {see:[1330,190,-2.5],pin:[1330,190,-2.9,'Umumiy stollar','Birga dars tayyorlash joyi']},
+ {see:[1345,640,-2.3],pin:[1270,640,-2.5,'Yog‘och amfiteatr','Uchrashuv va suhbatlar uchun']},
+ {cut:1},{sec:['2-qavat','Qabul bo‘limi',4]},{at:[880,392,1.7],look:[808,520,1.9]},
+ {go:[[828,420,1.68],[808,470,1.78],[808,632,3.6],[832,672,3.85],[1055,673,3.9],[1091,640,4.05],[1093,520,5.5],[1099,440,5.55],[1040,392,5.6],[978,394,5.6]],v:2.3,to:[925,243,5.0]},
+ {see:[925,243,5.0],pin:[935,243,4.85,'Qabul bo‘limi','Kurslar haqida ma’lumot beradi']},
+ {see:[766,362,5.7],pin:[766,379,6.9,'National','Chap yo‘lakdagi xonalar']},
+ {see:[890,424,4.7],pin:[890,420,4.45,'Kutish joyi','O‘tirib kutish uchun divan']},
+ {see:[1160,379,5.8],pin:[1150,379,6.4,'International','O‘ng yo‘lakdagi xonalar']},
+ {sec:['3-qavat','Zal',6]},{go:[[1075,398,5.58],[1100,440,5.52],[1096,470,5.5],[1055,482,5.5],[840,480,5.5],[808,512,5.75],[808,635,7.4],[832,672,7.6],[1055,673,7.65],[1091,640,7.8],[1093,515,9.2],[1078,436,9.35],[1045,402,9.35]],v:2.5,to:[1036,318,9.35]},
+ {see:[1036,318,9.35],pin:[1036,318,9.45,'SEOUL xonasi','Oyna devorli dars xonasi']},
+ {see:[850,440,8.9],pin:[850,450,8.6,'Administrator','3-qavat bo‘yicha yordam beradi']},
+ {see:[600,378,9.2],pin:[640,370,9.7,'IELTS zonasi','IELTSga tayyorlov xonalari']},
+ {sec:['3-qavat','Dars xonalari',8]},{go:[[1100,386,9.32],[1205,380,9.3]],v:1.6,to:[1500,379,9.4]},
+ {see:[1500,372,9.3],pin:[1445,341,9.5,'Raqamli xonalar','Har birining o‘z rangi bor']},
+ {go:[[1290,380,9.3],[1330,380,9.3]],v:1.3,to:[1514,379,9.8]},{see:[1514,379,9.7],pin:[1514,379,10.1,'CDI ROOM','Kompyuterda IELTS uchun']},
+ {sec:['3-qavat','Silicon Valley',9]},{go:[[1362,384,9.3],[1374,412,9.28],[1373,474,9.25],[1364,516,9.25]],v:1.2,to:[1490,490,9.35]},
+ {see:[1490,490,9.35],pin:[1488,488,9.75,'Silicon Valley','Kichik qabulxona']},
+ {sec:['3-qavat','Media room',10]},{go:[[1372,540,9.25],[1374,575,9.25],[1376,622,9.25]],v:1.2,to:[1230,640,8.9]},
+ {see:[1225,630,8.95],pin:[1235,628,8.6,'Media room','Video tayyorlash xonasi']},
+ {cut:1},{sec:['Registon o‘quv markazi','Sizni kutamiz',0]},{at:[1230,-430,3.2],look:[950,40,5.8]},{go:[[1120,-610,6],[960,-720,7]],v:1.7,to:[950,40,5.6]}];
+const SEC=[],CUTS=[],PINS=[],FX=[],CAMT=[];let TE=0;
+{const FS=30,ss=u=>{u=Math.max(0,Math.min(1,u));return u*u*u*(u*(6*u-15)+10)},near=(a,b)=>b+Math.atan2(Math.sin(a-b),Math.cos(a-b)),deg=Math.PI/180;
+ let P=null,yw=0,pt0=0,part=[],cur=null,open=null,parts=[];const m3=q=>[X(q[0]),q[2],Z(q[1])],ang=(p,l)=>{const q=m3(l),dx=q[0]-p[0],dz=q[2]-p[2];return[Math.atan2(dx,dz),Math.atan2(q[1]-p[1],Math.hypot(dx,dz))]};
+ const T=()=>parts.reduce((a,q)=>a+q.length,0)/FS,push=(p,y,v)=>part.push([...p,y,v]),shut=t=>{if(open){open[1]=t;open=null}},name=(q,t)=>{const e=[t,t+9,...q];PINS.push(e);open=e};
+ for(const q of FILM){const now=T();
+  if(q.sec)SEC.push([now,q.sec[0],q.sec[1],q.sec[2]]);
+  if(q.cut){shut(now-.15);CUTS.push(now)}
+  if(q.at){part=[];parts.push(part);P=m3(q.at);[yw,pt0]=ang(P,q.look)}
+  if(q.go){const pts=[P,...q.go.map(m3)],E=[pts[0].map((v,i)=>2*v-pts[1][i]),...pts,pts[pts.length-1].map((v,i)=>2*v-pts[pts.length-2][i])],S=[];
+   for(let k=1;k<E.length-2;k++){const[a,b,c,d]=[E[k-1],E[k],E[k+1],E[k+2]],dl=(u,v)=>Math.max(.15,Math.sqrt(Math.hypot(u[0]-v[0],u[1]-v[1],u[2]-v[2]))),t1=dl(a,b),t2=t1+dl(b,c),t3=t2+dl(c,d);for(let n=0;n<60;n++){const t=t1+(t2-t1)*n/60;S.push([0,1,2].map(i=>{const A1=(t1-t)/t1*a[i]+t/t1*b[i],A2=(t2-t)/(t2-t1)*b[i]+(t-t1)/(t2-t1)*c[i],A3=(t3-t)/(t3-t2)*c[i]+(t-t2)/(t3-t2)*d[i],B1=(t2-t)/t2*A1+t/t2*A2,B2=(t3-t)/(t3-t1)*A2+(t-t1)/(t3-t1)*A3;return(t2-t)/(t2-t1)*B1+(t-t1)/(t2-t1)*B2}))}}S.push(pts[pts.length-1]);
+   const L=[0];for(let k=1;k<S.length;k++)L.push(L[k-1]+Math.hypot(S[k][0]-S[k-1][0],S[k][1]-S[k-1][1],S[k][2]-S[k-1][2]));const len=L[L.length-1],atL=l=>{l=Math.max(0,Math.min(len,l));let k=1;while(k<L.length-1&&L[k]<l)k++;const f=(l-L[k-1])/((L[k]-L[k-1])||1);return S[k-1].map((v,i)=>v+(S[k][i]-v)*f)};
+   const yq=(a,b)=>Math.abs(near(a,b)-b),a0=atL(1.6),dz0=Math.atan2(a0[0]-P[0],a0[2]-P[2]),a1=atL(len-1.6),Pz=atL(len),dz1=Math.atan2(Pz[0]-a1[0],Pz[2]-a1[2]),tA=Math.max(1.6,yq(yw,dz0)/deg/30),tB=Math.max(1.9,yq(ang(Pz,q.to)[0],dz1)/deg/30),D=Math.max(2,len/q.v+1.3+Math.max(0,tA-1.6)*.55+Math.max(0,tB-1.9)*.55),n=Math.round(D*FS),e=Math.min(.45,1.9/D),V=[],C=[0];for(let k=0;k<n;k++){const u=(k+.5)/n;V.push(ss(u/e)*ss((1-u)/e))}V.forEach(v=>C.push(C[C.length-1]+v));const sum=C[n],y0=yw,v0=pt0,Pe=atL(len);let ya=yw,last=0;const ye0=ang(Pe,q.to);
+   const ah=[];for(let k=0;k<n;k++){const l=C[k]/sum*len,p=atL(l),a=atL(l+2.1),b=atL(l-.25),dx=a[0]-b[0],dz=a[2]-b[2];if(Math.hypot(dx,dz)>.3)ya=near(Math.atan2(dx,dz),ya);ah.push([p,ya,Math.atan2(a[1]-b[1],Math.hypot(dx,dz))*.42])}
+   for(const c of[1,2]){const sg=.75*FS,R=Math.ceil(sg*2.6),o=ah.map(v=>v[c]);for(let k=0;k<n;k++){let z=0,w=0;for(let j=-R;j<=R;j+=2){const g=Math.exp(-j*j/2/sg/sg);z+=g*o[Math.max(0,Math.min(n-1,k+j))];w+=g}ah[k][c]=z/w}}
+   const ye=near(ye0[0],ah[n-1][1]),wi=Math.min(.5,(tA+.5)/D),wo=Math.min(.6,(tB+.6)/D);shut(now+.35);if(q.pin)name(q.pin,now+(q.early||D-.6));for(let k=0;k<n;k++){const u=k/n,[p,a,v]=ah[k],A=ss(u/wi),B=ss((u-1+wo)/wo);push(p,(y0+(a-y0)*A)*(1-B)+ye*B,(v0+(v-v0)*A)*(1-B)+ye0[1]*B)}P=Pe;yw=ye;pt0=ye0[1]}
+  if(q.see){const a=ang(P,q.see),y1=near(a[0],yw),w=Math.hypot(y1-yw,a[1]-pt0)/deg,D=w<4?.35:Math.max(1.5,w/26),n=Math.round(D*FS),hold=q.hold||2.1+(q.pin[3].length+q.pin[4].length)*.022,h=Math.round(hold*FS),y0=yw,v0=pt0;shut(now+.3);
+   for(let k=0;k<n;k++){const u=ss(k/n);push(P,y0+(y1-y0)*u,v0+(a[1]-v0)*u)}name(q.pin,now+Math.max(.15,D*.82));
+   /* while a name is on, the picture still breathes: a very slow step towards the place */
+   const f=[Math.sin(y1),0,Math.cos(y1)],step=.16;for(let k=0;k<h;k++){const g=ss(k/h);push(P.map((v,i)=>v+f[i]*step*g),y1,a[1])}P=P.map((v,i)=>v+f[i]*step);yw=y1;pt0=a[1]}}
+ TE=T();if(open)shut(TE);
+ /* soften every corner in time, a third of a second each way, separately between the cuts */
+ let t0=0;for(const q of parts){const s=.3*FS,R=Math.ceil(s*3),K=[];for(let k=-R;k<=R;k++)K.push(Math.exp(-k*k/2/s/s));const z=K.reduce((a,b)=>a+b),n=q.length,out=q.map((_,k)=>{const o=[0,0,0,0,0];for(let j=-R;j<=R;j++){const e=q[Math.max(0,Math.min(n-1,k+j))],w=K[j+R]/z;for(let c=0;c<5;c++)o[c]+=e[c]*w}return o});
+  /* where the picture would swing faster than 52 degrees a second, time itself runs slower */
+  const rt=out.map((v,k)=>{const w=out[Math.min(n-1,k+1)],u=out[Math.max(0,k-1)];return Math.max(1,Math.hypot(w[3]-u[3],w[4]-u[4])/2*FS/deg/52)}),R2=Math.round(1.1*FS),sl=rt.map((_,k)=>{let z=0,w=0;for(let j=-R2;j<=R2;j++){const g=.5+.5*Math.cos(Math.PI*j/(R2+1));z+=g*Math.max(rt[Math.max(0,Math.min(n-1,k+j))],0);w+=g}return Math.max(1,z/w)}),
+   c=[0];for(let k=0;k<n;k++)c.push(c[k]+sl[k]/FS);CAMT.push({o:t0,on:n/FS,c,n,q:out});t0+=n/FS}
+ let at=0;for(const C of CAMT){C.a=at;C.b=at+C.c[C.n];at=C.b}
+ const mv=t=>{const C=CAMT.find(q=>t<q.o+q.on)||CAMT[CAMT.length-1],f=Math.max(0,Math.min(C.n,(t-C.o)*FS)),i=Math.min(C.n-1,Math.floor(f));return C.a+C.c[i]+(C.c[i+1]-C.c[i])*(f-i)};
+ for(const q of SEC)q[0]=mv(q[0]);CUTS.forEach((q,i)=>CUTS[i]=mv(q));for(const q of PINS){q[0]=mv(q[0]);q[1]=mv(q[1]-1e-6)}TE=at;
+ for(const C of CAMT){const m=Math.floor((C.b-C.a)*FS)+1,out=[];let k=0;for(let i=0;i<m;i++){const t=i/FS;while(k<C.n-1&&C.c[k+1]<t)k++;const u=Math.min(1,(t-C.c[k])/(C.c[k+1]-C.c[k])),A=C.q[k],B=C.q[Math.min(C.n-1,k+1)];out.push(A.map((v,j)=>v+(B[j]-v)*u))}C.q=out}}
+const fcam=(t,o)=>{const P=CAMT.find(q=>t<q.b)||CAMT[CAMT.length-1],n=P.q.length,f=Math.max(0,Math.min(n-1.001,(t-P.a)*30)),i=Math.floor(f),u=f-i,g=k=>P.q[Math.max(0,Math.min(n-1,k))],A=g(i-1),B=g(i),C=g(i+1),D=g(i+2),e=[0,1,2,3,4].map(c=>B[c]+.5*u*(C[c]-A[c]+u*(2*A[c]-5*B[c]+4*C[c]-D[c]+u*(3*(B[c]-C[c])+D[c]-A[c]))));o.p[0]=e[0]*S+950;o.p[1]=e[2]*Sz+380;o.p[2]=e[1];o.d[0]=Math.sin(e[3])*Math.cos(e[4]);o.d[1]=Math.sin(e[4]);o.d[2]=Math.cos(e[3])*Math.cos(e[4]);return o};
 let TR=null;const film=$('film'),svg=film.firstElementChild,NSV='http://www.w3.org/2000/svg',pinE=PINS.map(([,,,,,b,q])=>{const e=document.createElement('div');e.className='pin';const s=document.createElement('b');s.textContent=b;const u=document.createElement('span');u.textContent=q;e.append(s,u);film.append(e);const l=document.createElementNS(NSV,'line'),c=document.createElementNS(NSV,'circle');c.setAttribute('r',6);svg.append(l,c);return{e,l,c,on:false}});
 const tcap=(a,b)=>{const p=$('cap').firstElementChild;p.textContent=a;const s=$('cap').children[1];s.textContent=b||'';s.style.display=b?'':'none'};
 function whoosh(g=.5){hit1('w',g*.35,undefined,undefined,.8)}
@@ -1040,17 +1099,17 @@ function pop(){const c=SND.c;if(!c||c.state!=='running')return;const t=c.current
 const musB=()=>SND.ml=SND.ml||loadJS('music').then(()=>{const q=atob(window.__MUS),u=new Uint8Array(q.length);for(let i=0;i<q.length;i++)u[i]=q.charCodeAt(i);window.__MUS=null;SND.raw=u.buffer}).catch(()=>{});
 const musD=()=>SND.md||(SND.c&&SND.raw?SND.md=new Promise(ok=>SND.c.decodeAudioData(SND.raw,b=>{SND.mb=b;ok()},()=>ok())):Promise.resolve());
 function musStop(f=.5){if(!SND.ms)return;const{s,v}=SND.ms,t=SND.c.currentTime;SND.ms=null;v.gain.cancelScheduledValues(t);v.gain.setValueAtTime(v.gain.value,t);v.gain.linearRampToValueAtTime(0,t+f);s.stop(t+f+.05)}
-function musPlay(at){musStop(.12);if(!SND.mb||!SND.on||at>69)return;const c=SND.c,s=c.createBufferSource(),v=c.createGain();s.buffer=SND.mb;s.connect(v);v.connect(SND.out);v.gain.setValueAtTime(0,c.currentTime);v.gain.linearRampToValueAtTime(.42,c.currentTime+.15);s.start(0,at);SND.ms={s,v};SND.a0=c.currentTime-at}
+function musPlay(at){musStop(.12);if(!SND.mb||!SND.on||at>TE+1)return;const c=SND.c,s=c.createBufferSource(),v=c.createGain();s.buffer=SND.mb;s.connect(v);v.connect(SND.out);v.gain.setValueAtTime(0,c.currentTime);v.gain.linearRampToValueAtTime(.42,c.currentTime+.15);s.start(0,at);SND.ms={s,v};SND.a0=c.currentTime-at}
 const secOf=t=>{let i=0;SEC.forEach((q,k)=>{if(t>=q[0])i=k});return i};
 function seek(t){TR.t=t;TR.sec=-1;TR.fx=t;TR.dir=null;TR.done=false;musPlay(t);film.classList.remove('end');document.body.classList.remove('fend')}
 function tourEnd(){if(!TR)return;const s=SEC[secOf(TR.t)][3];TR=null;musStop();joy.x=joy.y=0;document.body.classList.remove('tour','fend');$('fade').classList.remove('on');pinE.forEach(q=>{q.on=false;q.e.classList.remove('on');q.l.style.opacity=q.c.style.opacity=0});cam.up.set(0,1,0);const a=PLC[s];put3(a[2],a[3],a[4],a[5]);frameView()}
 function tour(){$('pl').classList.remove('on');$('where').setAttribute('aria-expanded',false);if(document.pointerLockElement)document.exitPointerLock();fp=false;runT=false;$('run').setAttribute('aria-pressed',false);$('eye').setAttribute('aria-pressed',false);sound();document.body.classList.add('tour');tcap('Tayyorlanmoqda…');$('fade').classList.add('on');const go1=()=>{if(!document.body.classList.contains('tour')||TR)return;TR={t:0};seek(0);$('fade').classList.remove('on')};
  Promise.race([musB().then(musD),new Promise(q=>setTimeout(q,3500))]).then(()=>setTimeout(go1,250),go1);musB().then(musD).then(()=>{if(TR&&!SND.ms&&SND.mb)musPlay(TR.t)})}
 const FC={p:[0,0,0],d:[0,0,1]},fv=new THREE.Vector3();
-function drive(dt){const T=TR,c=SND.c;T.t+=dt;if(SND.ms&&c.state==='running'){const e=c.currentTime-SND.a0-T.t;T.t+=Math.abs(e)>.4?e:e*Math.min(1,dt*2)}const t=T.t,i=secOf(t);
- if(i!==T.sec){T.sec=i;tcap(SEC[i][1],SEC[i][2])}for(const f of FX)if(T.fx<f&&t>=f)whoosh(.42);for(const q of PINS)if(T.fx<q[0]&&t>=q[0])pop();T.fx=t;$('fade').classList.toggle('on',CUTS.some(q=>t>q-.3&&t<q+.12));$('cap').style.setProperty('--p',Math.min(1,t/68));
- if(t>68&&!T.done){T.done=true;document.body.classList.add('fend');tcap('Endi o‘zingiz yurib ko‘ring','Istagan qavat va xonaga kirishingiz mumkin')}
- fcam(t,FC);const cut=CUTS.some(q=>t>=q&&t-dt*1.5<q)||!T.dir;if(cut)T.dir=[...FC.d];else for(let k=0;k<3;k++)T.dir[k]+=(FC.d[k]-T.dir[k])*Math.min(1,dt*6);
+function drive(dt){const T=TR,c=SND.c;T.t+=dt;if(SND.ms&&c.state==='running'){const e=c.currentTime-SND.a0-T.t;T.t+=Math.abs(e)>1.2?e:e*Math.min(.12,dt*.6)}const t=T.t,i=secOf(t);
+ if(i!==T.sec){T.sec=i;tcap(SEC[i][1],SEC[i][2])}for(const f of FX)if(T.fx<f&&t>=f)whoosh(.42);for(const q of PINS)if(T.fx<q[0]&&t>=q[0])pop();T.fx=t;$('fade').classList.toggle('on',CUTS.some(q=>t>q-.38&&t<q+.15));$('cap').style.setProperty('--p',Math.min(1,t/TE));
+ if(t>=TE-.05&&!T.done){T.done=true;document.body.classList.add('fend');tcap('Endi o‘zingiz yurib ko‘ring','Istagan qavat va xonaga kirishingiz mumkin')}
+ fcam(t,FC);const cut=CUTS.some(q=>t>=q&&t-dt*1.5<q)||!T.dir;T.dir=[...FC.d];
  const[x,y,h]=FC.p,sx=X(x),sz=Z(y),l=Math.hypot(...T.dir)||1,dx=T.dir[0]/l,dy=T.dir[1]/l,dz=T.dir[2]/l;cam.position.set(sx,h,sz);cam.lookAt(sx+dx,h+dy,sz+dz);const fov=(innerWidth<innerHeight?72:58);if(Math.abs(cam.fov-fov)>.1){cam.fov=fov;cam.updateProjectionMatrix()}cam.updateMatrixWorld();
  W.x=sx;W.z=sz;W.y=W.vis=h-1.6;W.yaw=W.face=Math.atan2(dx,dz);W.real=0;slast=W.y;sounds(dt);crowd(dt);me.show(false);after(dt,inside(sx,sz),0,0);pins(t)}
 function pins(t){const w=innerWidth,h=innerHeight,on=[];PINS.forEach(([a,b,x,y,z],i)=>{const q=pinE[i];let s=t>=a&&t<b;if(s){fv.set(X(x),z,Z(y)).project(cam);s=fv.z<1&&Math.abs(fv.x)<1.02&&Math.abs(fv.y)<.92;if(s){q.x=(fv.x+1)/2*w;q.y=(1-fv.y)/2*h}}if(s!==q.on){q.on=s;q.e.classList.toggle('on',s);q.l.style.opacity=q.c.style.opacity=s?1:0;if(s){q.w=q.e.offsetWidth;q.h=q.e.offsetHeight;q.k=0}}if(s)on.push(q)});
@@ -1132,7 +1191,7 @@ let last=0;function tick(t){requestAnimationFrame(tick);const raw=t-last,dt=Math
  F.forEach((f,i)=>{const y=target(i);if(Math.abs(gap[i]-y)>.002){gap[i]=fly===1||!t?y:gap[i]+(y-gap[i])*Math.min(1,dt*7);dirty=2}f.g.position.y=gap[i];f.st.position.y=mode>=0&&mode<4&&i===mode-1?-H:gap[i]});
  if(fly){const k=fly===1?1:Math.min(1,dt*6);ctl.target.lerp(aim,k);cam.position.lerp(eye,k);if(cam.position.distanceTo(eye)<.02)fly=0;dirty=2}
  ctl.update();if(dirty){ren.render(scene,cam);labels();dirty--}}
-$('how').innerHTML=(fine?[['Yurish','W A S D yoki strelkalar'],['Atrofga qarash','Bosib, sichqonchani suring'],['Tezroq yurish','Shift'],['Qavat almashtirish','O‘ngdagi 3, 2, 1, -1']]:[['Yurish','Chapdagi doira'],['Atrofga qarash','Ekranni barmoq bilan suring'],['Qavat almashtirish','Pastdagi 3, 2, 1, -1']]).map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('');
+$('how').innerHTML=(fine?[['Yurish','W A S D yoki strelkalar'],['Atrofga qarash','Bosib, sichqonchani suring'],['Tezroq yurish','Shift'],['Qavat almashtirish','O‘ngdagi 3, 2, 1, -1']]:[['Yurish','Chapdagi doira'],['Atrofga qarash','Ekranni barmoq bilan suring'],['Qavat almashtirish','O‘ngdagi 3, 2, 1, -1']]).map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('');
 me.ready.then(()=>me.root.traverse(o=>{if(!o.material)return;const f=m=>{const n=m.clone();n.userData={fd:UF};lit(n);return n};o.material=Array.isArray(o.material)?o.material.map(f):f(o.material)})).catch(()=>{});
 let mpOn=false;const moreP1=()=>{if(mpOn)return;mpOn=true;moreP()};
 /* draw each hall once behind the card: shaders, textures and mirrors are then ready before the first step */
